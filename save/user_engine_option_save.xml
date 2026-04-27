@@ -1,0 +1,65 @@
+<EngineOptionSave ReflectObjectXMLDataVersion="9" _selectPreset="Custom">
+	<EngineOption Name="_option" Template="/OS_M_Windows::Default.engineoption" _check__videoOption="True" _check__resolutionOption="True" _check__graphicsOption="True" _check__controlsOption="True" _check__audioOption="True" _check__languageOption="True">
+		<EngineOptionVideo Name="_videoOption" Template="/OS_M_Windows::Default.engineoptionvideo">
+			<OptionBool Name="_enableFrameGeneration" _localStr="NVIDIA DLSS Frame Generation" _value="True"/>
+			<OptionStringVector Name="_numFramesToGenerate" _value="2">
+				<Vector Name="_enableGroup" IdBase="822" isOverrided="true">
+					<removedElements count="3">
+						<elementId value="189741761184137216"/>
+						<elementId value="189741766169067521"/>
+						<elementId value="189741769093545986"/>
+					</removedElements>
+					<OptionStringElement ItemID="1863655687282754358" _value="2" _useValueAsStr="True"/>
+				</Vector>
+			</OptionStringVector>
+			<OptionBool Name="_enableRayReconstruction" _value="True"/>
+			<OptionBool Name="_enableNvidiaReflex" _value="True"/>
+			<OptionInt Name="_cameraShakeScale" _value="20"/>
+			<OptionFloat Name="_cameraFovRate" _value="1.500000"/>
+			<OptionFloat Name="_cameraZoomDistanceRate" _value="1.500000"/>
+			<OptionBool Name="_isLinkZoomDistanceRateWithFov" _value="False"/>
+			<OptionFloat Name="_cameraUpOffsetRate" _value="0.000000"/>
+			<OptionBool Name="_enableCameraOffsetByVelocity" _value="False"/>
+			<OptionInt Name="_screenBlurScale" _value="10"/>
+			<OptionBool Name="_chromaticAberration" _value="False"/>
+			<OptionStringVector Name="_enableVsync" _value="Off"/>
+		</EngineOptionVideo>
+		<EngineOptionResolution Name="_resolutionOption" Template="/OS_M_Windows::Default.engineoptionresolution">
+			<EnumSelectDisplayType Name="_displayType" _select="Borderless"/>
+			<OptionStringVector Name="_upscaleModeSelect" _value="NVIDIA DLSS 4.5 L"/>
+			<EnumSelectResolutionScale Name="_upscaleResolution" _select="67%">
+				<Vector Name="_modeGroup" isOverrided="false">
+					<EnumOptionResolutionScale _localStr="UI_GameSetting_Common_Unuse"/>
+					<EnumOptionResolutionScale _mode="AA" _localStr="UI_GameSetting_Render_UpscaleResolution_DLAA" _descLocalStr="UI_GameSetting_Render_UpscaleResolution_NativeAADesc"/>
+					<EnumOptionResolutionScale _mode="67%" _localStr="UI_GameSetting_Render_UpscaleResolution_Quality" _descLocalStr="UI_GameSetting_Render_UpscaleResolution_QualityDesc"/>
+					<EnumOptionResolutionScale _mode="59%" _localStr="UI_GameSetting_Render_UpscaleResolution_Balanced" _descLocalStr="UI_GameSetting_Render_UpscaleResolution_BalancedDesc"/>
+					<EnumOptionResolutionScale _mode="50%" _localStr="UI_GameSetting_Render_UpscaleResolution_Performance" _descLocalStr="UI_GameSetting_Render_UpscaleResolution_PerformanceDesc"/>
+					<EnumOptionResolutionScale _mode="33%" _localStr="UI_GameSetting_Render_UpscaleResolution_UltraPerformance" _descLocalStr="UI_GameSetting_Render_UpscaleResolution_UltraPerformanceDesc"/>
+				</Vector>
+			</EnumSelectResolutionScale>
+		</EngineOptionResolution>
+		<EngineOptionGraphics Name="_graphicsOption" Template="/OS_M_Windows::Cinematic.engineoptiongraphics">
+			<OptionStringVector Name="_displacementScale" _value="Low"/>
+			<EnumSelectQualityLevel Name="_lightingQualityLevelSelect" _select="Maximum"/>
+			<OptionBool Name="_enableSmallScaleAutoplacement" _value="False"/>
+		</EngineOptionGraphics>
+		<EngineOptionControls Name="_controlsOption">
+			<OptionFloat Name="_gamePadCameraDamping" _value="1.000000"/>
+			<OptionFloat Name="_mouseCameraDamping" _value="1.000000"/>
+		</EngineOptionControls>
+		<EngineOptionAudio Name="_audioOption" Template="/OS_M_Windows::Default.engineoptionaudio">
+			<OptionInt Name="_soundMasterVolume" _value="30"/>
+			<OptionInt Name="_soundSFXVolume" _value="33"/>
+			<OptionInt Name="_soundMusicVolume" _value="33"/>
+			<OptionInt Name="_soundDialogVolume" _value="34"/>
+		</EngineOptionAudio>
+		<EngineOptionLanguage Name="_languageOption">
+			<EnumSelectShowPlayerCharacterHelmType Name="_showPlayerCharacterHelmType" _select="HideAlways"/>
+			<EnumSelectShowPlayerCharacterMeleeWeaponType Name="_showPlayerCharacterMeleeWeaponType" _select="ShowSelected"/>
+			<EnumSelectShowPlayerCharacterRangedWeaponType Name="_showPlayerCharacterRangedWeaponType" _select="ShowSelected"/>
+			<OptionBool Name="_minimapFixNorthDirection" _value="True"/>
+		</EngineOptionLanguage>
+	</EngineOption>
+	<EngineOptionSaveVersion Name="_version" _minor="1" _patch="1"/>
+</EngineOptionSave>
+
